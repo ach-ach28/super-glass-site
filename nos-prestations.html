@@ -14,14 +14,14 @@ gtag('config', 'AW-17915506691');
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17915506691"></script>
 <title>Nos prestations pare-brise à domicile | Super Glass</title>
-<meta name="description" content="Remplacement de pare-brise à domicile, toutes marques, calibration ADAS et suivi complet de votre dossier assurance : découvrez les prestations Super Glass.">
+<meta name="description" content="Remplacement de pare-brise à domicile, toutes marques, et suivi complet de votre dossier assurance : découvrez les prestations Super Glass.">
 <link rel="canonical" href="https://super-glass.fr/nos-prestations.html">
 <meta name="theme-color" content="#ef1c1c">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Super Glass">
 <meta property="og:url" content="https://super-glass.fr/nos-prestations.html">
 <meta property="og:title" content="Remplacement de pare-brise à domicile">
-<meta property="og:description" content="Remplacement de pare-brise à domicile, toutes marques, calibration ADAS et suivi complet de votre dossier assurance : découvrez les prestations Super Glass.">
+<meta property="og:description" content="Remplacement de pare-brise à domicile, toutes marques, et suivi complet de votre dossier assurance : découvrez les prestations Super Glass.">
 <meta property="og:image" content="https://super-glass.fr/partage-super-glass.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -734,15 +734,13 @@ gtag('config', 'AW-17915506691');
   /* --- badge offre --- */
   .offer-badge{display:flex; align-items:center; gap:14px; margin-top:18px; max-width:560px; padding:12px 18px 12px 12px; border-radius:18px; color:#fff;
     background:linear-gradient(135deg, #e11d1d 0%, #a90f0f 100%); box-shadow:0 14px 30px -14px rgba(169,15,15,.7);}
-  .ob-seal{position:relative; flex-shrink:0; width:98px; height:98px; display:grid; place-items:center;}
+  .ob-seal{position:relative; flex-shrink:0; width:78px; height:78px; display:grid; place-items:center; color:#3b2304;}
   .ob-seal svg{position:absolute; inset:0; width:100%; height:100%;}
   .ob-seal polygon{fill:#f0b84f; stroke:#fff3d6; stroke-width:1.5;}
-  .ob-seal-txt{position:relative; display:grid; justify-items:center; line-height:1; color:#3b2304; font-family:"Oswald","Oswald Fallback","Oswald Fallback R","Arial Narrow",sans-serif; text-transform:uppercase; font-weight:700;}
-  .ob-seal-txt small{font-size:.66rem; letter-spacing:.06em; font-weight:600;}
-  .ob-seal-txt b{font-size:1.6rem; margin:2px 0 1px; letter-spacing:-.01em;}
+  .ob-seal svg.ob-ico{position:relative; inset:auto; width:48%; height:48%;}
   .ob-text{display:grid; gap:4px;}
-  .ob-text strong{font-family:"Oswald","Oswald Fallback","Oswald Fallback R","Arial Narrow",sans-serif; font-weight:600; font-size:1.18rem; line-height:1.2; text-transform:uppercase; letter-spacing:.01em;}
-  .ob-text em{font-style:normal; font-size:.76rem; color:rgba(255,255,255,.86);}
+  .ob-text strong{font-family:"Oswald","Oswald Fallback","Oswald Fallback R","Arial Narrow",sans-serif; font-weight:700; font-size:2.1rem; line-height:1.08; text-transform:uppercase; letter-spacing:.01em;}
+  .ob-text em{font-style:normal; font-weight:500; font-size:1.05rem; line-height:1.3; color:rgba(255,255,255,.94);}
   /* elements cliquables : badge, fiches cadeaux, liens departements */
   a.offer-badge{text-decoration:none; cursor:pointer; -webkit-tap-highlight-color:transparent; transition:transform .18s ease, box-shadow .18s ease, filter .18s ease;}
   a.offer-badge:hover{color:#fff; transform:translateY(-2px); filter:brightness(1.06); box-shadow:0 18px 34px -14px rgba(169,15,15,.8);}
@@ -786,6 +784,8 @@ gtag('config', 'AW-17915506691');
   .id-list li span{color:var(--ink-soft);}
   .id-list a{color:inherit;}
   .gift-trust, .trust-link{margin:16px 0 0; font-size:.92rem;}
+  .gift-cond{margin:16px 0 0; font-size:.92rem; color:var(--ink-soft);}
+  .gift-cond + .gift-trust{margin-top:4px;}
   .gift-trust a, .trust-link a{color:var(--ink-soft); text-decoration:underline; text-underline-offset:3px;}
   .gift-trust a:hover, .trust-link a:hover{color:var(--accent-deep);}
   .trust-link{text-align:center;}
@@ -796,23 +796,23 @@ gtag('config', 'AW-17915506691');
   button.btn{cursor:pointer; font:inherit; font-family:"Oswald","Oswald Fallback","Oswald Fallback R", sans-serif; font-weight:600;}
   @media (max-width:860px){
     .hero-bleed .windshield-art{height:min(56vw, 30vh, 280px); margin:0 -20px -64px;}
-    .hero-bleed .windshield-art img{object-position:40% 27%;}
+    .hero-bleed .windshield-art img{object-position:50% 62%;}
   }
-  /* cadrage : logo SUPER GLASS du camion visible (haut / milieu de la photo) */
+  /* cadrage : voiture capot ouvert, camion et pare-brise neuf visibles */
   @media (min-width:861px){
-    .hero-bleed .windshield-art img{object-position:50% 30%;}
+    .hero-bleed .windshield-art img{object-position:100% 50%;}
     .hero-bleed .windshield-art{-webkit-mask-image:linear-gradient(90deg, transparent 0%, #000 26%), linear-gradient(0deg, transparent 0%, #000 22%); mask-image:linear-gradient(90deg, transparent 0%, #000 26%), linear-gradient(0deg, transparent 0%, #000 22%);}
   }
   @media (max-width:560px){
     .hero h1, .hero .hero-title{font-size:1.86rem; line-height:1.04;}
     .offer-badge{gap:12px; padding:10px 14px 10px 10px; margin-top:14px;}
-    .ob-seal{width:84px; height:84px;}
-    .ob-seal-txt b{font-size:1.36rem;}
-    .ob-text strong{font-size:1.02rem;}
+    .ob-seal{width:66px; height:66px;}
+    .ob-text strong{font-size:1.62rem;}
+    .ob-text em{font-size:.95rem;}
     .hero .hero-ctas{gap:10px; margin-top:14px;}
     .hero .hero-ctas .btn-lg{flex:1 1 auto; justify-content:center; padding:13px 16px;}
   }
-  @media (max-width:370px){ .hero h1, .hero .hero-title{font-size:1.7rem;} .ob-text strong{font-size:.95rem;} }
+  @media (max-width:370px){ .hero h1, .hero .hero-title{font-size:1.7rem;} .ob-text strong{font-size:1.5rem;} }
 
   /* --- avis en carrousel --- */
   .rv-top{display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:18px;}
@@ -938,10 +938,10 @@ gtag('config', 'AW-17915506691');
       <img width="1278" height="150" src="images/logo-super-glass.webp" alt="Super Glass">
     </a>
     <nav class="links" aria-label="Navigation principale">
-      <a href="offres-cadeaux.html">Offre cadeau</a>
       <a class="nav-engage" href="transparence-cadeaux.html" data-sg-event="clic_engagements_menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><span>Nos engagements</span></a>
       <a href="./#avis">Avis</a>
       <a href="nos-prestations.html">Prestations</a>
+      <a href="offres-cadeaux.html">Offre cadeau</a>
       <a href="./#realisations">Réalisations</a>
       <a href="./#zone">Zone d'intervention</a>
       <a href="./#faq">FAQ</a>
@@ -962,10 +962,10 @@ gtag('config', 'AW-17915506691');
       </button>
       <nav class="mobile-menu" id="mobile-menu" aria-label="Menu" hidden>
         <ul>
-          <li><a href="offres-cadeaux.html">Offre cadeau</a></li>
           <li><a class="nav-engage" href="transparence-cadeaux.html" data-sg-event="clic_engagements_menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><span>Nos engagements</span></a></li>
           <li><a href="./#avis">Avis clients</a></li>
           <li><a href="nos-prestations.html">Prestations</a></li>
+          <li><a href="offres-cadeaux.html">Offre cadeau</a></li>
           <li><a href="./#realisations">Réalisations</a></li>
           <li><a href="./#zone">Zone d'intervention</a></li>
           <li><a href="./#faq">FAQ</a></li>
@@ -1012,7 +1012,6 @@ gtag('config', 'AW-17915506691');
           <ul class="presta-list">
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Toutes marques et modèles, véhicules particuliers et utilitaires</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Vitrage certifié, conforme aux normes d'origine constructeur</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Calibration des caméras et capteurs d'aide à la conduite (ADAS) si nécessaire</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Intervention à domicile ou sur site, en 45 min à 1 h 30 en moyenne</li>
           </ul>
         </div>
@@ -1035,7 +1034,7 @@ gtag('config', 'AW-17915506691');
     <div class="final-cta">
       <p class="eyebrow">Une dernière chose</p>
       <h2>Un pare-brise abîmé ne s'arrange pas seul</h2>
-      <p>Contactez Super Glass maintenant : on s'occupe du devis, de votre assurance, de l'intervention à domicile — et de votre cadeau, jusqu'à 300 € offert.</p>
+      <p>Contactez Super Glass maintenant : on s'occupe du devis, de votre assurance, de l'intervention à domicile — et on vous offre la franchise.</p>
       <div class="final-ctas">
         <a class="btn btn-red btn-lg" href="tel:+33651842435">Appeler le 06 51 84 24 35</a>
         <a class="btn btn-ghost-dark btn-lg" href="https://wa.me/33651842435?text=Bonjour%20Super%20Glass%2C%20je%20souhaite%20profiter%20de%20votre%20offre%20pour%20remplacer%20mon%20pare-brise" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
